@@ -1,0 +1,186 @@
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+html,
+body {
+  overflow: hidden;
+  max-width: 100vw;
+  overflow-x: hidden;
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+@media (prefers-color-scheme: dark) {
+  html {
+    color-scheme: dark;
+  }
+}
+
+button {
+  padding: 14px 36px;
+  background: #66b0ff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+h1 {
+  color: #66b0ff;
+}
+h2 {
+  color: #eee8e8;
+  margin: 20px 0 30px;
+  font-weight: 400;
+  padding-bottom: 20px;
+  border-bottom: 2px solid #404040;
+}
+
+.mane {
+  background: #2d2d2d;
+  padding: 100px;
+  height: 100vh;
+  box-sizing: border-box;
+  text-align: center;
+}
+.cont {
+  background: #2d2d2d;
+  padding: 100px;
+  height: 100vh;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.slider{
+  width: 700px;     /*1200px*/
+  height: 600px;    /*800px*/
+  margin: 20px auto; 
+}  
+
+.textimg {
+  color: white;
+  position: absolute;
+  font-size: 3rem;
+  text-align: center;
+  width: 100%;          
+  height: 100%;     
+  /*display: flex;*/     
+  align-items: center; 
+  justify-content: center;
+  top: 0;               
+  left: 0;             
+  margin: 0;            
+  padding: 20px;        
+  box-sizing: border-box; 
+  word-wrap: break-word; 
+}
+.login-btn {
+  padding: 14px 36px;
+  background: #66b0ff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 40px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  margin-bottom: 20px;
+  transition: background 0.3s;
+}
+
+.login-btn:hover {
+  background: #4d8fd9;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 3;
+}
+
+.modal-content {
+  background: #2d2d2d;
+  border: 2px solid #66b0ff;
+  border-radius: 10px;
+  padding: 30px;
+  min-width: 300px;
+  max-width: 400px;
+  outline: none;
+  position: relative;
+  z-index: 4;
+}
+
+.form-input {
+  width: 100%;
+  padding: 8px 12px;
+  border-radius: 5px;
+  border: 1px solid #404040;
+  background-color: #1a1a1a;
+  color: #fff;
+  font-size: 16px;
+}
+
+.modal-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+}
+
+.submit-btn {
+  padding: 10px 20px;
+  background: #66b0ff;
+  color: #1a1a1a;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  flex: 1;
+  margin-right: 10px;
+  transition: background 0.3s;
+}
+
+.cancel-btn {
+  padding: 10px 20px;
+  background: #666;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+  flex: 1;
+  transition: background 0.3s;
+}
